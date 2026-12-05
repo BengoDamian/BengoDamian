@@ -4,6 +4,8 @@
 
 ### Responsable de Sistemas · Full Stack Developer · Automatización e IA aplicada
 
+**Cofundador de Oriavisión y Quirvo**
+
 **Diseño soluciones tecnológicas que ayudan a resolver problemas reales de operación y negocio.**
 
 [![Dbengotech](https://img.shields.io/badge/Dbengotech-2563EB?style=for-the-badge)](https://dbengotech.com.ar/) [![Portfolio técnico](https://img.shields.io/badge/Portfolio%20t%C3%A9cnico-181717?style=for-the-badge)](https://github.com/BengoDamian/portfolio) [![Oriavisión](https://img.shields.io/badge/Oriavisi%C3%B3n-181717?style=for-the-badge)](https://www.oriavision.com.ar/)
@@ -20,7 +22,7 @@ Soy Técnico Superior en Análisis de Sistemas. En 2020 comencé trabajando en l
 
 Trabajo desde el análisis de necesidades y la definición de prioridades hasta el desarrollo, integración, despliegue y evolución de las soluciones en producción. Combino criterio técnico, conocimiento del negocio y capacidad de comunicarme con perfiles técnicos y no técnicos.
 
-A través de [Dbengotech](https://dbengotech.com.ar/) y mis colaboraciones en [Oriavisión](https://www.oriavision.com.ar/), desarrollo productos digitales, herramientas operativas y soluciones tecnológicas para empresas.
+Soy cofundador de [Oriavisión](https://www.oriavision.com.ar/) y [Quirvo](https://quirvo.com.ar/), y a través de [Dbengotech](https://dbengotech.com.ar/) también desarrollo soluciones tecnológicas para empresas. Mi trabajo combina productos digitales, herramientas operativas y automatización.
 
 ## Qué hago
 
@@ -42,7 +44,7 @@ A través de [Dbengotech](https://dbengotech.com.ar/) y mis colaboraciones en [O
 | **Myriam Rodríguez Inmuebles** | Catálogo, administración, consultas y almacenamiento. | [Ver proyecto](https://www.myriamrodriguez.com.ar/) · [Caso de estudio](https://github.com/BengoDamian/portfolio/blob/main/case-studies/myriam-rodriguez-inmuebles.md) |
 | **Siempre de Guardia** | Directorio de servicios por rubro y zona. | [Ver proyecto](https://www.siempredeguardia.com.ar/) · [Caso de estudio](https://github.com/BengoDamian/portfolio/blob/main/case-studies/siempre-de-guardia.md) |
 | **Buscemi Buenos Aires** | Tiendanube, experiencia comercial, campañas y métricas. | [Ver proyecto](https://buscemi.com.ar/) · [Caso de estudio](https://github.com/BengoDamian/portfolio/blob/main/case-studies/buscemi.md) |
-| **Oriavisión** | Sitio de soluciones digitales, productos y trabajos. | [Ver proyecto](https://www.oriavision.com.ar/) · [Caso de estudio](https://github.com/BengoDamian/portfolio/blob/main/case-studies/oriavision.md) |
+| **Oriavisión** | Cofundador. Soluciones digitales, productos tecnológicos y proyectos para empresas. | [Ver proyecto](https://www.oriavision.com.ar/) · [Caso de estudio](https://github.com/BengoDamian/portfolio/blob/main/case-studies/oriavision.md) |
 
 [Ver todos los proyectos y casos de estudio](https://github.com/BengoDamian/portfolio) · [Trabajos de Oriavisión](https://www.oriavision.com.ar/trabajos/)
 
